@@ -1,6 +1,5 @@
 #include <iostream>
 using namespace std;
-
 class Product {
     int id;
     string name;
